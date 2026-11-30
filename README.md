@@ -28,6 +28,5 @@ If you want to know how I work, don't read my claims. Read the work.
 
 - **Design work** — product designs and prototypes: the workflow, the screens, the decisions behind them.
 - **Builds** — things I develop myself, including AI systems, each documented like a PM: the problem, the user, the decisions, the results, the failures.
-- **Experiments** — small tests with honest notes on what worked and what didn't. First one: **ai-prompt-lab**, a notebook of prompt experiments.
-
+- **Experiments** — small tests with honest notes on what worked and what didn't.
 🔗 linkedin.com/in/sudarshan-boppana
